@@ -1,0 +1,3 @@
+useDynLib(NakaPT2CD, .registration = TRUE)
+importFrom(Rcpp, evalCpp)
+export(rpt2c_naka, logU, spmk_fun, spmk_grad, E12, em_fit, tk_fit, ram_mcmc, mcmc_summary)

@@ -1,0 +1,7 @@
+^dist$
+^simulation$
+^application$
+^optimal_censoring$
+^results$
+^README\.md$
+^\.gitignore$

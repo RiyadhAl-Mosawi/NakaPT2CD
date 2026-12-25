@@ -1,0 +1,15 @@
+Package: NakaPT2CD
+Type: Package
+Title: Inference for the Capability Index S'pmk of the Nakagami Distribution
+Version: 2.0.0
+Date: 2026-12-22
+Authors@R: person("Riyadh", "Al-Mosawi", email = "riyadhrm@gmail.com", role = c("aut", "cre"))
+Description: Classical and Bayesian inference for the shape and scale parameters
+    of the Nakagami distribution and for the loss-based process capability index
+    S'pmk under progressive type-II censoring. Implements maximum likelihood and
+    maximum product of spacings estimation by the EM algorithm, the
+    Tierney-Kadane approximation and robust adaptive Metropolis sampling.
+License: GPL (>= 3)
+Encoding: UTF-8
+Imports: Rcpp
+LinkingTo: Rcpp
