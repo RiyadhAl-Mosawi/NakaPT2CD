@@ -10,7 +10,7 @@ Needs R, a C++ compiler (Rtools on Windows) and the package `Rcpp`.
 
 ```r
 install.packages("remotes")
-remotes::install_github("https://github.com/RiyadhAl-Mosawi/NakagamiPTIIC-PCI")
+remotes::install_github("https://github.com/RiyadhAl-Mosawi/NakaPT2CD")
 ```
 
 Or install `dist/NakaPT2CD_2.0.0.tar.gz` with
